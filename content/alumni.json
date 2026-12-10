@@ -1,5 +1,49 @@
 [
   {
+    "name": "Abhijnan Chakraborty",
+    "kind": "postdoc",
+    "formerRole": "PhD & postdoctoral researcher",
+    "coAdvisor": "Niloy Ganguly (PhD)",
+    "destination": "IIT Delhi",
+    "destinationRole": "Assistant Professor",
+    "destinationType": "First destination",
+    "url": "https://cse.iitkgp.ac.in/~abhijnan/index.html",
+    "source": "https://phd.cse.iitd.ac.in/index.php/2011-12-29-23-14-40/alumni-newsletter/134-alumni-newsletter-aug-2021"
+  },
+  {
+    "name": "Hoda Heidari",
+    "kind": "postdoc",
+    "formerRole": "Postdoctoral collaborator · ETH Zurich",
+    "destination": "Cornell University",
+    "destinationRole": "Postdoctoral Associate",
+    "destinationType": "First destination",
+    "url": "https://www.cs.cornell.edu/~hh732/",
+    "source": "https://www.cs.cornell.edu/~hh732/HodaHeidari-CV.pdf",
+    "note": "Collaborated with the group during her ETH Zurich postdoc. Her next appointment was at Cornell University in September 2019."
+  },
+  {
+    "name": "Elissa Redmiles",
+    "kind": "phd",
+    "formerRole": "Visiting researcher · University of Maryland",
+    "destination": "Microsoft Research",
+    "destinationRole": "Postdoctoral Researcher",
+    "destinationType": "First destination",
+    "url": "https://elissaredmiles.com/",
+    "source": "https://elissaredmiles.com/cv-eredmiles.pdf",
+    "note": "Visiting researcher at MPI-SWS during 2017–2020. Her first post-PhD appointment was at Microsoft Research during 2019–2020."
+  },
+  {
+    "name": "Giridhari Venkatadri",
+    "kind": "phd",
+    "formerRole": "PhD researcher · MPI-SWS / Northeastern University",
+    "coAdvisor": "Oana Goga (MPI-SWS)",
+    "destination": "Facebook",
+    "destinationType": "First destination",
+    "url": "https://www.linkedin.com/in/giridhari-venkatadri-ph-d-b695a025",
+    "source": "https://www.ccs.neu.edu/~amislove/assets/amislove-cv.pdf",
+    "note": "Co-advised by Oana Goga during his MPI-SWS doctoral work from 2013–2016, then advised by Alan Mislove at Northeastern University. Joined Facebook after completing his PhD in 2020."
+  },
+  {
     "name": "Abhisek Dash",
     "kind": "postdoc",
     "formerRole": "Postdoctoral researcher",

@@ -135,13 +135,5 @@
     "image": "aflah.jpg",
     "source": "https://aflah02.github.io/",
     "coAdvisor": "Abhilasha Ravichander"
-  },
-  {
-    "name": "Sayeh Jarollahi",
-    "role": "Doctoral Student",
-    "category": "phd",
-    "interests": "Content moderation and foundation models",
-    "url": "https://moderation-bench.github.io/",
-    "source": "https://moderation-bench.github.io/"
   }
 ]
